@@ -15,26 +15,6 @@ SFH proposes that **sentience is the fundamental substrate of reality**, and phy
 
 Five **independent 2024–2025 studies** in quantum biology and networks provide **converging empirical support**.
 
----
-
-## Repository Structure
-SFH_confirmation/
-├── graphics.py              ← Full simulation + 7 publication figures
-├── requirements.txt         ← Python dependencies
-├── data/
-│   └── viable_universes.csv ← Optional: full simulation output (N=60,000)
-├── figures/                 ← Generated PNGs (300 dpi)
-│   ├── 01_CF_Landscape.png
-│   ├── 02_Hierarchy.png
-│   ├── 03_Exclusion.png
-│   ├── 04_Chi_Peaks.png
-│   ├── 05_3D_CF.png
-│   ├── 06_Optimization_Path.png
-│   └── 07_P_Value.png
-├── sentience_full.tex       ← Full LaTeX source (peer-review version)
-├── references.bib           ← Bibliography
-└── README.md                ← This file
-text---
 
 ## How to Reproduce
 
